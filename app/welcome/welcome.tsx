@@ -323,6 +323,45 @@ export default function Welcome({
         ) : null}
       </header>
 
+      {/* Website Announcement Banner */}
+      <section
+        aria-labelledby="website-announcement"
+        className="relative w-full border-b-2 border-slate-400 bg-gradient-to-r from-black via-slate-900 to-black text-white"
+      >
+        <div className="mx-auto max-w-7xl px-5 py-7 text-center sm:px-6 sm:py-8">
+          <p className="text-xs font-bold uppercase tracking-[0.3em] text-slate-400">
+            AVIOS RESEARCH
+          </p>
+
+          <h2
+            id="website-announcement"
+            className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl"
+          >
+            Exciting Changes Are Underway
+          </h2>
+
+          <p className="mx-auto mt-3 max-w-3xl text-sm leading-7 text-slate-300 sm:text-base">
+            Avios Research is currently undergoing website and payment system
+            improvements. We remain open and continue to accept orders.
+          </p>
+
+          <p className="mt-2 text-sm leading-7 text-slate-300 sm:text-base">
+            To place an order, please email{" "}
+            <a
+              href="mailto:support@aol.com"
+              className="break-all font-bold text-white underline decoration-slate-400 underline-offset-4 transition hover:text-slate-300"
+            >
+              support@aol.com
+            </a>
+            .
+          </p>
+
+          <p className="mt-3 text-xs text-slate-400 sm:text-sm">
+            Thank you for your patience and continued support.
+          </p>
+        </div>
+      </section>
+
       {/* Hero */}
       <section className="relative overflow-hidden border-b border-slate-200 bg-white">
         <div
@@ -652,3 +691,6 @@ export default function Welcome({
     </main>
   );
 }
+
+
+
