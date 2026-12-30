@@ -691,6 +691,3 @@ export default function Welcome({
     </main>
   );
 }
-
-
-
